@@ -1,19 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200&section=header&text=PRATHAM%20MALKAN&fontColor=e6edf3&fontSize=46&fontAlignY=40&desc=Creative%20Technologist%20%E2%80%A2%20Designer%20%E2%80%A2%20Full-Stack%20Developer&descColor=8b949e&descSize=16&descAlignY=64" alt="Pratham Malkan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200&section=header&text=PRATHAM%20MALKAN&fontColor=e6edf3&fontSize=46&fontAlignY=40&desc=Full-Stack%20Engineer%20%E2%80%A2%20Creative%20Technologist%20%E2%80%A2%20Security-First&descColor=8b949e&descSize=16&descAlignY=64" alt="Pratham Malkan" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&lines=Building+full-stack+products+end+to+end;Next.js+%C2%B7+Django+%C2%B7+Flask+%C2%B7+Supabase;Fintech+%C2%B7+E-commerce+%C2%B7+Web+Apps;Design+meets+engineering" alt="typing" />
 
 <br/>
 
 [![Followers](https://img.shields.io/github/followers/prathammalkan?style=flat-square&color=161b22&labelColor=0d1117&logo=github)](https://github.com/prathammalkan?tab=followers)
-[![Repos](https://img.shields.io/badge/public_repos-12-161b22?style=flat-square&labelColor=0d1117)](https://github.com/prathammalkan?tab=repositories)
+[![Focus](https://img.shields.io/badge/Focus-Fintech_%26_Full--Stack-161b22?style=flat-square&labelColor=0d1117)](https://github.com/prathammalkan?tab=repositories)
 [![Views](https://komarev.com/ghpvc/?username=prathammalkan&style=flat-square&color=161b22&labelColor=0d1117)](https://github.com/prathammalkan)
 
-[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/pratham.designz)
-[![X](https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=white)](https://x.com/PrathamM1310)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ag-kohl.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-malkan-aa2388376)
-[![Discord](https://img.shields.io/badge/Discord-0d1117?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YFaEx7A2)
+[![X](https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=white)](https://x.com/PrathamM1310)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:malkanpratham@gmail.com)
 
 </div>
@@ -27,90 +26,73 @@ My work spans a **personal finance operating system**, **e-commerce stores**, a 
 
 ```yaml
 name:      Pratham Malkan
-role:      Creative Technologist
-focus:     [Full-Stack Web, UI/UX, Motion, Fintech]
-learning:  [Advanced Next.js, Interactive UI, AI-powered workflows]
-open_to:   [Freelance, Collaboration, Open Source]
+role:      Full-Stack Engineer & Creative Technologist
+focus:     [Fintech Systems, Secure Web Architecture, Full-Stack Next.js/Python]
+open_to:   [Full-Time SWE Roles, Freelance, Collaboration]
 ```
 
 <br/>
 
 ## `> featured projects`
 
-### 💸 [NisFlow Finance](https://github.com/prathammalkan/Nisflow-Finance)
+### 💸 [NisFlow Finance](https://github.com/prathammalkan/Nisflow-Finance) · [Live App ↗](https://nisflow-finance.vercel.app)
 > A production-grade **personal financial operating system for India**, built on an immutable double-entry ledger.
 
-Accounts, loans, payables and receivables, investments and IPOs, savings goals, UPI and bank engines, tax calculator and records, reconciliation, rules, and AI-assisted insights. Security-first: row-level security on every table, SHA-256 audit log, and automated security and E2E tests.
+Accounts, loans, payables and receivables, investments and IPOs, savings goals, UPI and bank engines, tax calculator and records, reconciliation, rules, and AI-assisted insights. Security-first: row-level security on all 52 tables, timing-safe CRON auth, and 700 automated tests.
 
 `Next.js 16` `TypeScript` `Supabase / PostgreSQL` `Tailwind` `Radix UI` `Gemini AI` `Playwright`
 
 ---
 
-### 🔥 [FireFleet](https://github.com/prathammalkan/FireFLeet)
-> A beautiful personal finance tracker: plan your wealth, track expenses, stay on budget.
+### 🔥 [FireFleet](https://github.com/prathammalkan/FireFLeet) · [Live App ↗](https://fire-f-leet.vercel.app)
+> A personal wealth & budget PWA: plan your wealth, track expenses, stay on budget.
 
-Budgeting, analytics, history, onboarding flow and installable PWA experience.
+Budgeting, analytics, history, onboarding flow, DPDP account deletion, and installable PWA experience with 66 automated tests and CI branch protection.
 
-`Next.js` `TypeScript` `Supabase` `Zustand` `Recharts` `Motion`
-
----
-
-### 💎 [VELOURA](https://github.com/prathammalkan/VELOURA)
-> A luxury jewellery e-commerce experience with a 3D and motion-rich storefront.
-
-Shop, product pages, cart, checkout, user accounts and an admin area, with full documentation of the site map and UI system.
-
-`Next.js` `TypeScript` `Three.js` `GSAP` `Framer Motion` `Supabase`
+`Next.js 16` `TypeScript` `Supabase` `Zustand` `Recharts` `Jest`
 
 ---
 
-### 💅 [Floralyn Nails](https://github.com/prathammalkan/FLORALYN-NAILS)
-> A production booking website for a real nail art studio in Jetpur, Gujarat.
+### 💎 [VELOURA](https://github.com/prathammalkan/VELOURA) · [Live App ↗](https://veloura-orpin-chi.vercel.app)
+> A luxury jewellery e-commerce experience with SSR catalog, service-role order RPC boundary, and motion-rich storefront.
 
-Appointment booking, admin dashboard, WhatsApp notifications, SEO (sitemap, robots), and optimised images.
+SSR catalog, product pages, cart, transactional checkout, cancellation stock restoration, user accounts, and DPDP privacy controls.
 
-`HTML` `CSS` `JavaScript` `Supabase` `Resend` `Vercel / Netlify`
+`Next.js 16` `TypeScript` `Framer Motion` `Zustand` `Supabase`
 
 ---
 
-### 📺 [Stream View](https://github.com/prathammalkan/STREAM_VIEW)
-> A responsive **PWA** to watch up to 12 YouTube videos at once in a dynamic grid.
+### 📺 [Stream View](https://github.com/prathammalkan/STREAM_VIEW) · [Live App ↗](https://stream-view-xi.vercel.app)
+> A local-first **PWA** to watch up to 12 YouTube videos at once in a dynamic grid.
 
-Google sign-in, saved sessions in IndexedDB, per-tile and global controls, offline app shell, accessibility-first, and unit-tested.
+Optional Google GIS sign-in, saved sessions in IndexedDB, strict URL/CSP security headers, accessibility-first, and 92 Vitest unit tests.
 
 `React 18` `TypeScript` `Vite` `Tailwind` `Zustand` `Vitest` `PWA`
 
 ---
 
-### 📱 [MobStore](https://github.com/prathammalkan/MOB-STORE)
-> A premium mobile phone storefront with an **IMEI-based warranty and service** flow.
+### 📱 [MobStore](https://github.com/prathammalkan/MOB-STORE) · [Live App ↗](https://mob-store-seven.vercel.app)
+> An electronics storefront with an **IMEI-based warranty & service** queue.
 
-Search, filter and sort, cart and checkout, invoices, order history, and an admin dashboard with revenue stats and a service queue.
+Search, filter and sort, cart and atomic `FOR UPDATE` PostgreSQL checkout, HMAC CSRF protection, invoices, and an admin dashboard.
 
 `Flask` `PostgreSQL` `Cloudinary` `Gunicorn`
 
 ---
 
-### 🔎 [LostLink](https://github.com/prathammalkan/LOST-LINK)
-> A lost-and-found platform with authentication, item reporting and a claim workflow.
+### 🎮 [Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE) · [Live App ↗](https://gamezone-bay-theta.vercel.app)
+> A gaming lounge booking & cafe commerce platform with overlap-safe slots, security headers, audit logging, and DPDP controls.
 
-Report lost or found items, browse listings, contact owners, and manage claim requests from an inbox.
-
-`Django` `PostgreSQL` `Cloudinary` `WhiteNoise`
+`Django 6` `PostgreSQL` `WhiteNoise` `Vercel`
 
 ---
 
-### 🎮 [Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE)
-> A gaming zone platform: game library, station booking, reviews, wishlist, gallery and food menu.
+### 💅 [Floralyn Studio](https://floralyn-nails.vercel.app) *(Client Case Study)*
+> Production booking website & studio admin portal for a real nail art studio in Jetpur, Gujarat.
 
-`Django` `PostgreSQL` `WhiteNoise` `Vercel`
+Appointment booking, admin dashboard, Telegram/email notifications, SEO (sitemap, robots), and privacy consent controls.
 
----
-
-### 🌐 [Portfolio V1](https://github.com/prathammalkan/PORTFOLIO-AG) *(archived)*
-> A production-grade portfolio with its own **CMS**: animated world selector, custom video player, admin with RBAC and audit logging, rate-limited contact form, analytics and blog.
-
-`Next.js 16` `Supabase` `GSAP` `Lenis` `Resend`
+`HTML` `CSS` `JavaScript` `Supabase` `Resend` `Vercel`
 
 <br/>
 
@@ -144,14 +126,9 @@ Report lost or found items, browse listings, contact owners, and manage claim re
 
 <br/>
 
-## `> github stats`
+## `> contribution activity`
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=prathammalkan&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=8b949e&text_color=8b949e" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathammalkan&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="top languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathammalkan&bg_color=0d1117&color=8b949e&line=30363d&point=e6edf3&area=true&area_color=161b22&hide_border=true" alt="activity graph" />
 
 <img src="https://raw.githubusercontent.com/prathammalkan/prathammalkan/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
 
