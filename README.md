@@ -1,224 +1,85 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200&section=header&text=PRATHAM%20MALKAN&fontColor=e6edf3&fontSize=46&fontAlignY=40&desc=Full-Stack%20Engineer%20%E2%80%A2%20Creative%20Technologist%20%E2%80%A2%20Security-First&descColor=8b949e&descSize=16&descAlignY=64" alt="Pratham Malkan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=190&section=header&text=PRATHAM%20MALKAN&fontColor=e6edf3&fontSize=44&fontAlignY=40&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20FinTech%20Systems%20%26%20Secure%20Web%20Architecture&descColor=8b949e&descSize=15&descAlignY=64" alt="Pratham Malkan" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&lines=Building+full-stack+products+end+to+end;Next.js+%C2%B7+Django+%C2%B7+Flask+%C2%B7+Supabase;Fintech+%C2%B7+E-commerce+%C2%B7+Web+Apps;Design+meets+engineering" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=C9D1D9&center=true&vCenter=true&width=720&lines=Production+FinTech+Ledgers+%C2%B7+Row-Level+Security+%C2%B7+Automated+CI;Next.js+16+%C2%B7+TypeScript+%C2%B7+PostgreSQL+%C2%B7+Django+%C2%B7+Flask;Transactional+Concurrency+%C2%B7+OWASP+AppSec+%C2%B7+DPDP+Compliance" alt="typing" />
 
 <br/>
 
-[![Followers](https://img.shields.io/github/followers/prathammalkan?style=flat-square&color=161b22&labelColor=0d1117&logo=github)](https://github.com/prathammalkan?tab=followers)
-[![Focus](https://img.shields.io/badge/Focus-Fintech_%26_Full--Stack-161b22?style=flat-square&labelColor=0d1117)](https://github.com/prathammalkan?tab=repositories)
-[![Views](https://komarev.com/ghpvc/?username=prathammalkan&style=flat-square&color=161b22&labelColor=0d1117)](https://github.com/prathammalkan)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ag-kohl.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-malkan-aa2388376)
-[![X](https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=white)](https://x.com/PrathamM1310)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:malkanpratham@gmail.com)
+[![Flagship Live](https://img.shields.io/badge/Flagship_System-NisFlow_Finance-1f6feb?style=flat-square&logo=vercel&logoColor=white)](https://nisflow-finance.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pratham_Malkan-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-malkan-aa2388376)
+[![Email](https://img.shields.io/badge/Email-malkanpratham%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:malkanpratham@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/prathammalkan?style=flat-square&color=161b22&labelColor=0d1117&logo=github)](https://github.com/prathammalkan?tab=followers)
 
 </div>
 
 <br/>
 
-## `> whoami`
+## Engineering Overview
 
-I build **complete products, not just pages**: from database design and secure auth to polished, animated interfaces.
-My work spans a **personal finance operating system**, **e-commerce stores**, a **booking platform for a real business**, and **PWAs**, with design as a core part of how I build.
+Full-stack software engineer focused on **security-first web systems, transactional data integrity, and production FinTech/commerce architectures**. Every flagship repository below is live in production on Vercel, protected by automated CI pipelines, and hardened with defense-in-depth database, session, and API controls.
 
 ```yaml
-name:      Pratham Malkan
-role:      Full-Stack Engineer & Creative Technologist
-focus:     [Fintech Systems, Secure Web Architecture, Full-Stack Next.js/Python]
-open_to:   [Full-Time SWE Roles, Freelance, Collaboration]
+name:          Pratham Malkan
+focus:         Full-Stack Software Engineering · FinTech & Distributed Web Systems
+core_stack:    [TypeScript, Next.js 16, React 19, Python, Django 6, Flask, PostgreSQL, Supabase]
+verification:  879+ Automated Tests (Node Test Runner, Jest, Vitest, Django Test, Playwright)
+security:      PostgreSQL RLS, Immutable Ledgers, Atomic Locking, HMAC CSRF, Strict CSP, DPDP
+availability:  Full-Time Software Engineering Roles (Backend / Full-Stack / Product Security)
 ```
 
 <br/>
 
-## `> featured projects`
+## Production Engineering Portfolio
 
-### 💸 [NisFlow Finance](https://github.com/prathammalkan/Nisflow-Finance) · [Live App ↗](https://nisflow-finance.vercel.app)
-> A production-grade **personal financial operating system for India**, built on an immutable double-entry ledger.
+| System | Architecture & Security Highlights | Verification | Live App | CI |
+| :--- | :--- | :--- | :--- | :---: |
+| **[NisFlow Finance](https://github.com/prathammalkan/Nisflow-Finance)**<br/>`Next.js 16` · `TypeScript` · `PostgreSQL` | Immutable double-entry ledger RPCs, `decimal.js` precision, RLS enforced across `52` tables, Upstash rate limiting, timing-safe CRON auth, DPDP reset/delete. | **700** tests (16 suites) | [Live ↗](https://nisflow-finance.vercel.app) | [![CI](https://github.com/prathammalkan/Nisflow-Finance/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/Nisflow-Finance/actions/workflows/ci.yml) |
+| **[FireFleet](https://github.com/prathammalkan/FireFLeet)**<br/>`Next.js 16` · `TypeScript` · `Supabase` | Multi-tenant account isolation with fail-closed PostgreSQL migration gates, PWA offline resilience, safe redirect checks, DPDP deletion, strict branch protection. | **66** Jest tests (9 suites) | [Live ↗](https://fire-f-leet.vercel.app) | [![CI](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml) |
+| **[VELOURA](https://github.com/prathammalkan/VELOURA)**<br/>`Next.js 16` · `Supabase` · `Zustand` | SSR luxury commerce platform, privileged checkout RPC revoked from `anon`/`authenticated`, idempotent stock restoration, distributed rate limiting. | Lint + `next build` (32 routes) | [Live ↗](https://veloura-orpin-chi.vercel.app) | [![CI](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml) |
+| **[Stream View](https://github.com/prathammalkan/STREAM_VIEW)**<br/>`React 18` · `Vite 6` · `IndexedDB` | Local-first 12-tile PWA with strict YouTube URL/domain origin sanitization, IndexedDB persistence, optional Google GIS OAuth, CSP & HSTS headers. | **92** Vitest tests (6 suites) | [Live ↗](https://stream-view-xi.vercel.app) | [![CI](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml) |
+| **[Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE)**<br/>`Django 6` · `PostgreSQL` · `WhiteNoise` | Overlap-safe station booking (overnight midnight wrap), fail-closed secret checks, audit logging middleware, IP auth rate limiting, `/health/` DB probe. | **21** Django tests + `--deploy` | [Live ↗](https://gamezone-bay-theta.vercel.app) | [![CI](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml) |
+| **[MobStore](https://github.com/prathammalkan/MOB-STORE)**<br/>`Flask` · `PostgreSQL` · `Cloudinary` | Electronics storefront & IMEI warranty ticket workflow with atomic `SELECT ... FOR UPDATE` inventory checkout locks and HMAC CSRF protection. | `py_compile` + CI gate | [Live ↗](https://mob-store-seven.vercel.app) | [![CI](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml) |
 
-Accounts, loans, payables and receivables, investments and IPOs, savings goals, UPI and bank engines, tax calculator and records, reconciliation, rules, and AI-assisted insights. Security-first: row-level security on all 52 tables, timing-safe CRON auth, and 700 automated tests.
-
-`Next.js 16` `TypeScript` `Supabase / PostgreSQL` `Tailwind` `Radix UI` `Gemini AI` `Playwright`
-
----
-
-### 🔥 [FireFleet](https://github.com/prathammalkan/FireFLeet) · [Live App ↗](https://fire-f-leet.vercel.app)
-> A personal wealth & budget PWA: plan your wealth, track expenses, stay on budget.
-
-Budgeting, analytics, history, onboarding flow, DPDP account deletion, and installable PWA experience with 66 automated tests and CI branch protection.
-
-`Next.js 16` `TypeScript` `Supabase` `Zustand` `Recharts` `Jest`
-
----
-
-### 💎 [VELOURA](https://github.com/prathammalkan/VELOURA) · [Live App ↗](https://veloura-orpin-chi.vercel.app)
-> A luxury jewellery e-commerce experience with SSR catalog, service-role order RPC boundary, and motion-rich storefront.
-
-SSR catalog, product pages, cart, transactional checkout, cancellation stock restoration, user accounts, and DPDP privacy controls.
-
-`Next.js 16` `TypeScript` `Framer Motion` `Zustand` `Supabase`
-
----
-
-### 📺 [Stream View](https://github.com/prathammalkan/STREAM_VIEW) · [Live App ↗](https://stream-view-xi.vercel.app)
-> A local-first **PWA** to watch up to 12 YouTube videos at once in a dynamic grid.
-
-Optional Google GIS sign-in, saved sessions in IndexedDB, strict URL/CSP security headers, accessibility-first, and 92 Vitest unit tests.
-
-`React 18` `TypeScript` `Vite` `Tailwind` `Zustand` `Vitest` `PWA`
-
----
-
-### 📱 [MobStore](https://github.com/prathammalkan/MOB-STORE) · [Live App ↗](https://mob-store-seven.vercel.app)
-> An electronics storefront with an **IMEI-based warranty & service** queue.
-
-Search, filter and sort, cart and atomic `FOR UPDATE` PostgreSQL checkout, HMAC CSRF protection, invoices, and an admin dashboard.
-
-`Flask` `PostgreSQL` `Cloudinary` `Gunicorn`
-
----
-
-### 🎮 [Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE) · [Live App ↗](https://gamezone-bay-theta.vercel.app)
-> A gaming lounge booking & cafe commerce platform with overlap-safe slots, security headers, audit logging, and DPDP controls.
-
-`Django 6` `PostgreSQL` `WhiteNoise` `Vercel`
-
----
-
-### 💅 [Floralyn Studio](https://floralyn-nails.vercel.app) *(Client Case Study)*
-> Production booking website & studio admin portal for a real nail art studio in Jetpur, Gujarat.
-
-Appointment booking, admin dashboard, Telegram/email notifications, SEO (sitemap, robots), and privacy consent controls.
-
-`HTML` `CSS` `JavaScript` `Supabase` `Resend` `Vercel`
+> **Client Production Case Study (Source Private):** **[Floralyn Studio](https://floralyn-nails.vercel.app)** — Commercial appointment booking portal & studio admin dashboard deployed for a client business (`Supabase`, `Resend`, `Vercel`, SEO/sitemap, privacy consent controls).
 
 <br/>
 
-## `> tech arsenal`
+## Core Engineering Stack
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178c6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f7df1e)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
-![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-0d1117?style=for-the-badge&logo=greensock&logoColor=88ce02)
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776ab)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=44b78b)
+![Next.js](https://img.shields.io/badge/Next.js_16-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-0d1117?style=for-the-badge&logo=react&logoColor=61dafb)
+![Python](https://img.shields.io/badge/Python_3.12-0d1117?style=for-the-badge&logo=python&logoColor=3776ab)
+![Django](https://img.shields.io/badge/Django_6-0d1117?style=for-the-badge&logo=django&logoColor=44b78b)
 ![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169e1)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ecf8e)
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169e1)
+![Supabase](https://img.shields.io/badge/Supabase_RLS-0d1117?style=for-the-badge&logo=supabase&logoColor=3ecf8e)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088ff)
+![Jest](https://img.shields.io/badge/Jest_%26_Vitest-0d1117?style=for-the-badge&logo=jest&logoColor=c21325)
 ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=f05032)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=f24e1e)
-![Photoshop](https://img.shields.io/badge/Photoshop-0d1117?style=for-the-badge&logo=adobephotoshop&logoColor=31a8ff)
-![After Effects](https://img.shields.io/badge/After_Effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=9999ff)
-![Blender](https://img.shields.io/badge/Blender-0d1117?style=for-the-badge&logo=blender&logoColor=e87d0d)
 
 </div>
 
 <br/>
 
-## `> contribution activity`
+## Repository Governance & Security Standards
+
+All public showcase repositories adhere to uniform production engineering hygiene:
+- **Zero-Secret VCS Policy:** Full commit histories audited; CI pipelines actively block `.env*`, `.sqlite*`, `.db`, `.pem`, and `.key` files on every push and PR.
+- **Database & Transaction Safety:** Row-Level Security (`auth.uid()`), locked `SECURITY DEFINER` RPC boundaries, atomic `FOR UPDATE` stock locks, and double-entry accounting invariants.
+- **Supply Chain & Disclosure:** Dependabot alerts & automated updates enabled across all flagship repos with documented [`SECURITY.md`](./SECURITY.md) disclosure policies, `MIT` licensing, and least-privilege (`contents: read`) GitHub Actions workflows.
+
+<br/>
+
+## Contribution Activity
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/prathammalkan/prathammalkan/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
-
-</div>
-
-<br/>
-
-## `> how to contribute`
-
-New to open source? No problem. These steps work for **every repository** on my profile, and for any other GitHub project too.
-
-**1. Fork**: open the repo and click **Fork** (top right). You get your own copy.
-
-**2. Clone**: download your copy to your computer.
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-```
-
-**3. Branch**: never work on `main`. Make a new branch named after your change.
-```bash
-git checkout -b fix/short-description
-```
-
-**4. Set up and change**: follow the project's own README to install and run it, then make your change.
-```bash
-# Next.js / React projects
-npm install && cp .env.example .env.local && npm run dev
-
-# Django / Flask projects
-python -m venv venv && source venv/bin/activate
-pip install -r requirements.txt
-```
-
-**5. Commit**: save your work with a clear message.
-```bash
-git add .
-git commit -m "fix: describe what you changed"
-```
-
-**6. Push**
-```bash
-git push origin fix/short-description
-```
-
-**7. Open a Pull Request**: go to your fork on GitHub, click **Compare & pull request**, explain *what* and *why*, then submit. I review every PR.
-
-<details>
-<summary><b>Keep your fork up to date</b></summary>
-
-```bash
-git remote add upstream https://github.com/prathammalkan/<repo-name>.git
-git fetch upstream
-git checkout main
-git merge upstream/main
-```
-</details>
-
-<details>
-<summary><b>Good first contributions</b></summary>
-
-- Fix typos or improve documentation
-- Report a bug: **Issues → New issue** (add steps to reproduce and a screenshot)
-- Suggest a feature in an issue *before* building it
-- Improve accessibility, performance or test coverage
-</details>
-
-**Ground rules:** be kind, keep one PR to one change, never commit secrets (`.env` files), and test before you push.
-
-<br/>
-
-## `> work with me`
-
-Have an idea, a business site, a store, or a product to build? I take on freelance projects, from design to deployment.
-
-<div align="center">
-
-[![Email me](https://img.shields.io/badge/Email_me-malkanpratham@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malkanpratham@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-malkan-aa2388376)
-
-<br/>
-
-```text
-Design should feel alive.
-Development should feel invisible.
-Experiences should feel memorable.
-```
-
-<sub>⭐ Star the repos you like. It helps a lot.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:0d1117&height=90&section=footer" alt="footer" />
 
 </div>
