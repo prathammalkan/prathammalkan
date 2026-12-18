@@ -82,6 +82,6 @@ All public showcase repositories adhere to uniform production engineering hygien
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/prathammalkan/prathammalkan/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+<img src="./assets/contributions/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
 
 </div>
