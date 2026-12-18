@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Flagship Live](https://img.shields.io/badge/Flagship_System-NisFlow_Finance-1f6feb?style=flat-square&logo=vercel&logoColor=white)](https://nisflow-finance.vercel.app)
+[![Flagship Repo](https://img.shields.io/badge/Flagship_System-NisVoice-1f6feb?style=flat-square&logo=github&logoColor=white)](https://github.com/prathammalkan/NisVoice)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pratham_Malkan-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-malkan-aa2388376)
 [![Email](https://img.shields.io/badge/Email-malkanpratham%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:malkanpratham@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/prathammalkan?style=flat-square&color=161b22&labelColor=0d1117&logo=github)](https://github.com/prathammalkan?tab=followers)
@@ -17,14 +17,14 @@
 
 ## Engineering Overview
 
-Full-stack software engineer focused on **security-first web systems, transactional data integrity, and production FinTech/commerce architectures**. Every flagship repository below is live in production on Vercel, protected by automated CI pipelines, and hardened with defense-in-depth database, session, and API controls.
+Full-stack software engineer focused on **security-first web systems, transactional data integrity, and production commerce and finance-tool architectures**. Most flagship repositories below are live in production on Vercel, protected by automated CI pipelines, and hardened with defense-in-depth database, session, and API controls.
 
 ```yaml
 name:          Pratham Malkan
 location:      Gujarat, India
-focus:         Full-Stack Software Engineering · FinTech & Distributed Web Systems
+focus:         Full-Stack Software Engineering · Secure Web Systems & Data Integrity
 core_stack:    [TypeScript, Next.js 16, React 19, Python, Django 6, Flask, PostgreSQL, Supabase]
-verification:  1,370+ Automated Tests (Node Test Runner, Jest, Vitest, pytest, Django Test, Playwright)
+verification:  700+ Automated Tests (Node Test Runner, Jest, Vitest, pytest, Django Test, Playwright)
 security:      PostgreSQL RLS, Immutable Ledgers, Atomic Locking, HMAC CSRF, Strict CSP, DPDP
 availability:  Full-Time Software Engineering Roles (Backend / Full-Stack / Product Security)
 ```
@@ -35,15 +35,15 @@ availability:  Full-Time Software Engineering Roles (Backend / Full-Stack / Prod
 
 | System | Architecture & Security Highlights | Verification | Live App | CI |
 | :--- | :--- | :--- | :--- | :---: |
-| **[NisFlow Finance](https://github.com/prathammalkan/Nisflow-Finance)**<br/>`Next.js 16` · `TypeScript` · `PostgreSQL` | Immutable double-entry ledger RPCs, `decimal.js` precision, RLS enforced across `52` tables, Upstash rate limiting, timing-safe CRON auth, DPDP reset/delete. | **700** tests (16 suites) | [Live ↗](https://nisflow-finance.vercel.app) | [![CI](https://github.com/prathammalkan/Nisflow-Finance/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/Nisflow-Finance/actions/workflows/ci.yml) |
-| **[FireFleet](https://github.com/prathammalkan/FireFLeet)**<br/>`Kotlin` · `Next.js 16` · `Supabase` | Offline-first Buckwheat-grade budget app across Native Android (Compose/Glance/BiometricPrompt) & Web PWA with SQLite WAL sync outbox and Supabase RLS. | **86** Jest + Android CI | [Live ↗](https://fire-f-leet.vercel.app) | [![CI](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml) |
-| **[VELOURA](https://github.com/prathammalkan/VELOURA)**<br/>`Next.js 16` · `Supabase` · `Zustand` | SSR luxury commerce platform, privileged checkout RPC revoked from `anon`/`authenticated`, idempotent stock restoration, distributed rate limiting. | **27** Vitest tests + lint + `next build` (32 routes) | [Live ↗](https://veloura-orpin-chi.vercel.app) | [![CI](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml) |
-| **[Stream View](https://github.com/prathammalkan/STREAM_VIEW)**<br/>`React 18` · `Vite 6` · `IndexedDB` | Local-first 12-tile PWA with strict YouTube URL/domain origin sanitization, IndexedDB persistence, optional Google GIS OAuth, CSP & HSTS headers. | **92** Vitest tests (6 suites) | [Live ↗](https://stream-view-xi.vercel.app) | [![CI](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml) |
-| **[Fall Split](https://github.com/prathammalkan/Fall-Split)**<br/>`React` · `Vite` · `Supabase` · `Capacitor` | Expense-splitting PWA & Android/iOS shells with integer currency math, offline queue/sync, RLS, and Edge Functions for account deletion & Web Push (SSRF-validated). | **415** Vitest + **18** E2E | [Live ↗](https://fall-split.vercel.app) | [![CI](https://github.com/prathammalkan/Fall-Split/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/Fall-Split/actions/workflows/ci.yml) |
-| **[Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE)**<br/>`Django 6` · `PostgreSQL` · `WhiteNoise` | Overlap-safe station booking (overnight midnight wrap), fail-closed secret checks, audit logging middleware, IP auth rate limiting, `/health/` DB probe. | **21** Django tests + `--deploy` | [Live ↗](https://gamezone-bay-theta.vercel.app) | [![CI](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml) |
-| **[MobStore](https://github.com/prathammalkan/MOB-STORE)**<br/>`Flask` · `PostgreSQL` · `Cloudinary` | Electronics storefront & IMEI warranty ticket workflow with atomic `SELECT ... FOR UPDATE` inventory checkout locks and HMAC CSRF protection (enforced by tests). | **38** pytest tests + CI gate | [Live ↗](https://mob-store-seven.vercel.app) | [![CI](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml) |
+| **[NisVoice](https://github.com/prathammalkan/NisVoice)**<br/>`Next.js 16` · `Capacitor 9` · `Supabase` | Offline-first voice and money app for Android, iOS and web: on-device parser, PBKDF2 PIN and biometric lock, AES-256-GCM encrypted backups, end-to-end encrypted sync under forced RLS. | **38** Node tests (6 suites) | — | [![CI](https://github.com/prathammalkan/NisVoice/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/NisVoice/actions/workflows/ci.yml) |
+| **[FireFleet](https://github.com/prathammalkan/FireFLeet)**<br/>`Next.js 16` · `React 19` · `Supabase` | Personal budget PWA with weekly and monthly budgets, a daily spending allowance, Supabase RLS per user and an offline service worker. | **66** Jest tests (9 suites) | [Live ↗](https://fire-f-leet.vercel.app) | [![CI](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/FireFLeet/actions/workflows/ci.yml) |
+| **[VELOURA](https://github.com/prathammalkan/VELOURA)**<br/>`Next.js 16` · `Supabase` · `Zustand` | Luxury commerce platform; checkout RPC with row locks recomputes prices and stock server-side, idempotent stock restoration, Redis rate limiting, RLS. | **27** Vitest security tests + lint + build | [Live ↗](https://veloura-orpin-chi.vercel.app) | [![CI](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/VELOURA/actions/workflows/ci.yml) |
+| **[Stream View](https://github.com/prathammalkan/STREAM_VIEW)**<br/>`React` · `Vite` · `IndexedDB` | Local-first PWA that plays up to 12 YouTube streams in a grid; strict YouTube URL validation, IndexedDB sessions, optional Google sign-in, CSP and HSTS headers. | **92** Vitest tests (6 suites) | [Live ↗](https://stream-view-xi.vercel.app) | [![CI](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/STREAM_VIEW/actions/workflows/ci.yml) |
+| **[Fall Split](https://github.com/prathammalkan/Fall-Split)**<br/>`React` · `Vite` · `Supabase` · `Capacitor` | Expense-splitting PWA with Android and iOS shells; integer money math, offline queue and sync, RLS, Edge Functions for account deletion and SSRF-validated Web Push. | **409** Vitest tests + Playwright E2E | [Live ↗](https://fall-split.vercel.app) | [![CI](https://github.com/prathammalkan/Fall-Split/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/Fall-Split/actions/workflows/ci.yml) |
+| **[Gaming Cafe](https://github.com/prathammalkan/GAMING-CAFE)**<br/>`Django 6` · `PostgreSQL` · `WhiteNoise` | Gaming-lounge booking with overlap-safe station slots (overnight wrap), cafeteria cart and orders, audit logging, IP rate limiting, `/health/` probe. | **21** Django tests + `check --deploy` | [Live ↗](https://gamezone-bay-theta.vercel.app) | [![CI](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/GAMING-CAFE/actions/workflows/ci.yml) |
+| **[MobStore](https://github.com/prathammalkan/MOB-STORE)**<br/>`Flask` · `PostgreSQL` · `Cloudinary` | Electronics storefront with `SELECT ... FOR UPDATE` stock locks at checkout, HMAC CSRF protection, session rotation, IMEI-linked service requests. | **38** pytest tests + CI gate | [Live ↗](https://mob-store-seven.vercel.app) | [![CI](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml/badge.svg)](https://github.com/prathammalkan/MOB-STORE/actions/workflows/ci.yml) |
 
-> **Client Production Case Study (Source Private):** **[Floralyn Studio](https://floralyn-nails.vercel.app)** — Commercial appointment booking portal & studio admin dashboard deployed for a client business (`Supabase`, `Resend`, `Vercel`, SEO/sitemap, privacy consent controls).
+> **Client Production Case Study (Source Private):** **[Floralyn Studio](https://floralyn-nails.vercel.app)** — Appointment booking site and admin portal for a nail-art studio (`Vercel Functions`, `Supabase`, `Resend`).
 
 <br/>
 
