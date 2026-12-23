@@ -11,12 +11,16 @@ on:
 permissions: {}
 
 jobs:
+concurrency:
+  group: snake-update
+  cancel-in-progress: false
+
+jobs:
   generate:
-    permissions:
-      contents: write
+    if: github.ref == 'refs/heads/main'
+    permissions: {}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
       - name: Generate snake animation
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -24,11 +28,52 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             dist/github-contribution-grid-snake.svg
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: snake-images
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
 
-      - name: Update contribution images on the default branch
+  publish:
+    needs: generate
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: snake-images
+          path: ${{ runner.temp }}/snake-images
+      - name: Validate and publish contribution images
+        env:
+          SNAKE_DIR: ${{ runner.temp }}/snake-images
         run: |
-          install -D dist/github-contribution-grid-snake.svg assets/contributions/github-contribution-grid-snake.svg
-          install -D dist/github-contribution-grid-snake-dark.svg assets/contributions/github-contribution-grid-snake-dark.svg
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          src = Path(os.environ['SNAKE_DIR'])
+          names = {'github-contribution-grid-snake.svg', 'github-contribution-grid-snake-dark.svg'}
+          assert {p.name for p in src.iterdir()} == names
+          ns = '{http://www.w3.org/2000/svg}'
+          attrs = {'viewBox', 'width', 'height', 'class', 'x', 'y', 'rx', 'ry'}
+          for name in names:
+              path = src / name
+              assert not path.is_symlink() and path.is_file() and path.stat().st_size < 2_000_000
+              data = path.read_bytes()
+              lower = data.lower()
+              assert all(term not in lower for term in (b'<!', b'url(', b'@import', b'\\'))
+              root = ET.fromstring(data)
+              assert root.tag == ns + 'svg'
+              for node in root.iter():
+                  assert node.tag in {ns + tag for tag in ('svg', 'desc', 'style', 'rect')}
+                  assert set(node.attrib) <= attrs
+          PY
+          install -D "$SNAKE_DIR/github-contribution-grid-snake.svg" assets/contributions/github-contribution-grid-snake.svg
+          install -D "$SNAKE_DIR/github-contribution-grid-snake-dark.svg" assets/contributions/github-contribution-grid-snake-dark.svg
           git add -- assets/contributions
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
