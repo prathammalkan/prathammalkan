@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Pratham Malkan — Product engineering, design and developer tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#182133"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6ee7d8"/><stop offset="1" stop-color="#8da8ff"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M 34 0 H 0 V 34" fill="none" stroke="#8295b6" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="310" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="310" rx="18" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="306" rx="16" fill="none" stroke="#344460"/>
+  <rect x="36" y="33" width="54" height="54" rx="12" fill="#162b39" stroke="#4ac7b9"/>
+  <text x="63" y="68" text-anchor="middle" fill="#8be8dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="700">PM</text>
+  <text x="105" y="55" fill="#94acc7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="2">INDEPENDENT ENGINEERING PORTFOLIO</text>
+  <text x="105" y="76" fill="#667e9a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">GUJARAT · INDIA</text>
+  <path d="M36 111 H713" stroke="#344460"/>
+  <text x="36" y="177" fill="#f3f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="53" font-weight="700" letter-spacing="-2">Software with purpose.</text>
+  <text x="38" y="219" fill="#a6b8cf" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="21">Real workflows. Thoughtful design. Reliable systems.</text>
+  <rect x="36" y="251" width="104" height="26" rx="5" fill="#153637"/><text x="88" y="269" text-anchor="middle" fill="#8be8dd" font-family="ui-monospace, monospace" font-size="12" font-weight="700">PRODUCT</text>
+  <rect x="151" y="251" width="124" height="26" rx="5" fill="#223355"/><text x="213" y="269" text-anchor="middle" fill="#afc1ff" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ENGINEERING</text>
+  <rect x="286" y="251" width="93" height="26" rx="5" fill="#313046"/><text x="332" y="269" text-anchor="middle" fill="#d7caff" font-family="ui-monospace, monospace" font-size="12" font-weight="700">DESIGN</text>
+  <g fill="none" stroke="#324761" stroke-width="2">
+    <path d="M770 56V131H849V183H930"/>
+    <path d="M770 254V207H849V183H930"/>
+    <path d="M1011 56V131H930V183"/>
+    <path d="M1011 254V207H930V183"/>
+    <path d="M930 183H1101V102"/>
+    <path d="M930 183H1101V254"/>
+  </g>
+  <g fill="#152b36" stroke="#488f91"><rect x="733" y="28" width="134" height="55" rx="10"/><rect x="733" y="226" width="134" height="55" rx="10"/></g>
+  <g fill="#242e48" stroke="#6887b5"><rect x="966" y="28" width="134" height="55" rx="10"/><rect x="966" y="226" width="134" height="55" rx="10"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" text-anchor="middle">
+    <text x="800" y="60" fill="#83dfd3">LOCAL-FIRST</text><text x="800" y="258" fill="#83dfd3">MOBILE</text>
+    <text x="1033" y="60" fill="#a8baff">DATA</text><text x="1033" y="258" fill="#a8baff">TOOLING</text>
+  </g>
+  <rect x="863" y="136" width="135" height="94" rx="15" fill="#142335" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="930" cy="163" r="6" fill="#6ee7d8"/>
+  <text x="930" y="191" text-anchor="middle" fill="#e8efff" font-family="ui-monospace, monospace" font-size="17" font-weight="700">BUILD</text>
+  <text x="930" y="210" text-anchor="middle" fill="#829cb9" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">ITERATE</text>
+  <g fill="#758daa"><circle cx="770" cy="131" r="4"/><circle cx="849" cy="207" r="4"/><circle cx="1011" cy="131" r="4"/><circle cx="1101" cy="102" r="4"/><circle cx="1101" cy="254" r="4"/></g>
+</svg>
