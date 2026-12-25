@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/profile-hero.svg" alt="Software with purpose — product engineering and design" width="100%" />
+
 # Hi, I’m Pratham Malkan.
 
 **Full-stack software engineer · Product-minded builder · Application security**
